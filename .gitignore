@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+/backend/node_modules/
+/frontend/node_modules/
+
+# Production/Build outputs
+/backend/dist/
+/frontend/.next/
+/frontend/out/
+/frontend/build/
+
+# Local Environment Variables
+.env
+.env.local
+.env.*.local
+/backend/.env
+/frontend/.env.local
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+*.pem
+
+# Editor configurations
+.vscode/
+.idea/
+*.suo
+*.sln
+*.swp
